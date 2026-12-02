@@ -17,7 +17,7 @@ Teaching assistant in the undergraduate professional study programme in Informat
 
 My research is on action quality assessment: automatically judging how well a movement is performed from video, with powerlifting as the main use case.
 
-- **A Pilot Study of Action Quality Assessment with Vision-Language Models on Powerlifting Video Data**<br>J. Torić, M. Šarlija and L. Petrović, MIPRO Robotics 2026<br>[doi:10.1109/MIPROROBOTICS70521.2026.11761899](https://doi.org/10.1109/MIPROROBOTICS70521.2026.11761899) · [code and dataset](https://github.com/jtoric/powerlifting-vlm-aqa)
+- **A Pilot Study of Action Quality Assessment with Vision-Language Models on Powerlifting Video Data**<br>J. Torić, M. Šarlija and L. Petrović, MIPRO Robotics 2026<br>[doi:10.1109/MIPROROBOTICS70521.2026.11761899](https://doi.org/10.1109/MIPROROBOTICS70521.2026.11761899)<br>[code and dataset](https://github.com/jtoric/powerlifting-vlm-aqa)
 
 All publications are on [Google Scholar](https://scholar.google.com/citations?user=-V1Pv1AAAAAJ&hl=en).
 
